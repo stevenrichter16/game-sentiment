@@ -1,0 +1,28 @@
+{
+  "kind": "youtube#commentThreadListResponse",
+  "pageInfo": {"totalResults": 1, "resultsPerPage": 1},
+  "items": [
+    {
+      "kind": "youtube#commentThread",
+      "id": "THREAD_3",
+      "snippet": {
+        "videoId": "VID_AAA",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "id": "TOP_3",
+          "snippet": {
+            "textOriginal": "Refunded after 20 minutes, did not click with me at all.",
+            "authorDisplayName": "@refunder",
+            "authorChannelId": {"value": "UC_refunder"},
+            "likeCount": 3,
+            "publishedAt": "2024-12-09T19:45:00Z",
+            "updatedAt": "2024-12-09T19:45:00Z"
+          }
+        },
+        "totalReplyCount": 0,
+        "canReply": true,
+        "isPublic": true
+      }
+    }
+  ]
+}

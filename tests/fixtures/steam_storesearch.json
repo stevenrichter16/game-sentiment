@@ -1,0 +1,61 @@
+{
+  "total": 3,
+  "items": [
+    {
+      "type": "app",
+      "name": "Caves of Qud",
+      "id": 333640,
+      "price": {
+        "currency": "USD",
+        "initial": 2999,
+        "final": 2999
+      },
+      "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/333640/33c8dafcca0476f3f8927a2ab09917e93665f0e3/capsule_231x87.jpg?t=1775742814",
+      "metascore": "91",
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "streamingvideo": false,
+      "controller_support": "full"
+    },
+    {
+      "type": "app",
+      "name": "Caves of Qud Soundtrack",
+      "id": 1247760,
+      "price": {
+        "currency": "USD",
+        "initial": 999,
+        "final": 999
+      },
+      "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1247760/capsule_231x87.jpg?t=1732928306",
+      "metascore": "",
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "streamingvideo": false
+    },
+    {
+      "type": "app",
+      "name": "Caves of Qud - Pets of Harvest Dawn",
+      "id": 3252660,
+      "price": {
+        "currency": "USD",
+        "initial": 499,
+        "final": 499
+      },
+      "tiny_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3252660/9356d883f273408445d4beb7edf5969396a73013/capsule_231x87.jpg?t=1733417573",
+      "metascore": "",
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "streamingvideo": false,
+      "controller_support": "full"
+    }
+  ]
+}

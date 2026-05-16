@@ -1,0 +1,67 @@
+{
+  "kind": "youtube#commentThreadListResponse",
+  "nextPageToken": "PAGE2TOKEN",
+  "pageInfo": {"totalResults": 2, "resultsPerPage": 2},
+  "items": [
+    {
+      "kind": "youtube#commentThread",
+      "id": "THREAD_1",
+      "snippet": {
+        "videoId": "VID_AAA",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "id": "TOP_1",
+          "snippet": {
+            "textOriginal": "200 hours in and still finding new things. Best roguelike ever made.",
+            "authorDisplayName": "@deepcaver",
+            "authorChannelId": {"value": "UC_deepcaver"},
+            "likeCount": 42,
+            "publishedAt": "2024-12-07T10:00:00Z",
+            "updatedAt": "2024-12-07T10:00:00Z"
+          }
+        },
+        "totalReplyCount": 1,
+        "canReply": true,
+        "isPublic": true
+      },
+      "replies": {
+        "comments": [
+          {
+            "kind": "youtube#comment",
+            "id": "REPLY_1A",
+            "snippet": {
+              "textOriginal": "honestly haven't played it but the art looks ugly to me",
+              "authorDisplayName": "@driveby",
+              "authorChannelId": {"value": "UC_driveby"},
+              "likeCount": 0,
+              "publishedAt": "2024-12-07T11:30:00Z",
+              "parentId": "TOP_1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "id": "THREAD_2",
+      "snippet": {
+        "videoId": "VID_AAA",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "id": "TOP_2",
+          "snippet": {
+            "textOriginal": "The UI is rough but the depth is unmatched.",
+            "authorDisplayName": "@ui_critic",
+            "authorChannelId": {"value": "UC_uicritic"},
+            "likeCount": 7,
+            "publishedAt": "2024-12-08T08:15:00Z",
+            "updatedAt": "2024-12-08T08:15:00Z"
+          }
+        },
+        "totalReplyCount": 0,
+        "canReply": true,
+        "isPublic": true
+      }
+    }
+  ]
+}

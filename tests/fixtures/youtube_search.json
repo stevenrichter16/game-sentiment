@@ -1,0 +1,24 @@
+{
+  "kind": "youtube#searchListResponse",
+  "pageInfo": {"totalResults": 2, "resultsPerPage": 2},
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "id": {"kind": "youtube#video", "videoId": "VID_AAA"},
+      "snippet": {
+        "title": "Caves of Qud Review - The Best Roguelike?",
+        "channelTitle": "RoguelikeChannel",
+        "publishedAt": "2024-12-05T15:00:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "id": {"kind": "youtube#video", "videoId": "VID_BBB"},
+      "snippet": {
+        "title": "Caves of Qud 1.0 Launch Impressions",
+        "channelTitle": "IndieGameDen",
+        "publishedAt": "2024-12-06T09:30:00Z"
+      }
+    }
+  ]
+}
